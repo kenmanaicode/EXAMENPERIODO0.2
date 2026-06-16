@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body {
+    padding: 30px;
+    background: rgb(125, 245, 135);
+}
+
+.form-group {
+    margin: 5px 0;
+}
+
+.form-control {
+    padding: .375rem .75rem;
+    color: rgb(245, 125, 235);
+}
+#Productos {
+    background-color: rgb(135, 84, 224);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.Recetas-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 10px;
+}
+
+.Recetas-container > div {
+    border: 2px solid rgb(241, 33, 137);
+    border-radius: 10px;
+    padding: 10px;
+    background-color: rgb(224, 232, 248);
+    text-align: center;
+    cursor: pointer;
+    transition: .3s;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.Recetas-container >div:hover{
+    transform: translateY(-10px);
+}
+
+.Recetas-container img {
+    width: 100%;
+    height: 200px;
+    background-clip: rgb(175, 97, 136);
+}
+
+.Recetas-container p {
+    height: 150px;
+}
+
+.Recetas-container h3 {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.Recetas-container h4 {
+    margin-top: 15px;
+    background: #ecb7d3;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    display: inline-block;
+    align-self: center;
+    font-weight: bold;
+    box-shadow: 0 0 8px #d43391;
+}
+    
